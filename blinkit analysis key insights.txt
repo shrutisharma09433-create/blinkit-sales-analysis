@@ -1,0 +1,50 @@
+BLINKIT SALES ANALYSIS - KEY INSIGHTS
+
+1. Overall Sales:
+- Total Sales is 1,201,681.
+- Average Sales is 140.99.
+- The dataset contains 8,523 records.
+
+2. Sales by Fat Content:
+- Low Fat products have total sales of 776,320.
+- Regular products have total sales of 425,362.
+- Low Fat products contribute 64.6% of total sales.
+
+3. Sales by Item Type:
+- Fruits and Vegetables have the highest sales of 178,124.
+- Snack Foods are the second-highest category with sales of 175,434.
+- Seafood has the lowest sales of 9,078.
+
+4. Sales by Outlet Size:
+- Medium outlets have the highest sales of 507,896.
+- Small outlets have sales of 444,794.
+- High outlets have the lowest sales of 248,992.
+
+5. Sales by Outlet Location:
+- Tier 3 outlets have the highest sales of 472,133.
+- Tier 2 outlets have sales of 393,151.
+- Tier 1 outlets have the lowest sales of 336,398.
+
+6. Sales by Outlet Establishment Year:
+- Outlets established in 2018 have the highest sales of 204,522.
+- Outlets established in 2011 have the lowest sales of 78,132.
+- Other establishment years have sales mostly around 130K.
+
+7. Sales by Outlet Type:
+- Supermarket Type1 has the highest sales of 787,550.
+- Grocery Stores have sales of 151,939.
+- Supermarket Type2 has sales of 131,478.
+- Supermarket Type3 has the lowest sales of 130,715.
+
+8. Key Observations:
+- Low Fat products generate more sales than Regular products.
+- Fruits and Vegetables are the top-selling item category.
+- Supermarket Type1 contributes the highest total sales.
+- Tier 3 outlets perform better in terms of total sales.
+- Outlets established in 2018 generate the highest sales.
+
+Conclusion:
+The analysis shows that product category, fat content, outlet type, outlet size and outlet location are important areas for understanding Blinkit's sales performance. Fruits and Vegetables and Low Fat products contribute significantly to total sales. Supermarket Type1 and Tier 3 outlets also show strong sales performance.
+
+Tools Used:
+Python (Pandas, NumPy, Matplotlib) and Power BI.
